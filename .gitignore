@@ -1,0 +1,25 @@
+.lake/
+/lake-packages/
+/build/
+
+# Lean and native build artifacts created outside Lake's build directory
+*.olean
+*.olean.*
+*.ilean
+*.ilean.*
+*.ir
+*.trace
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Local caches, logs, and editor files
+.cache/
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.swp
+*~
